@@ -24,7 +24,7 @@ class AppTheme {
       surfaceContainerLowest: AppColors.surfaceLight,
       surfaceContainerLow: AppColors.surfaceVariantLight,
       surfaceContainer: AppColors.surfaceVariantLight,
-      surfaceContainerHigh: const Color(0xFFE3E9E3),
+      surfaceContainerHigh: const Color(0xFFE3E7E4),
       outline: AppColors.borderLight,
       outlineVariant: AppColors.borderLight,
     );

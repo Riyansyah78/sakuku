@@ -25,7 +25,7 @@ class HomeScreen extends ConsumerWidget {
     final isHidden = ref.watch(isBalanceHiddenProvider);
 
     return Scaffold(
-      backgroundColor: Theme.of(context).colorScheme.surface,
+      backgroundColor: Theme.of(context).scaffoldBackgroundColor,
       body: SafeArea(
         bottom: false,
         child: dashboardAsync.when(
@@ -35,8 +35,8 @@ class HomeScreen extends ConsumerWidget {
             slivers: [
               SliverAppBar(
                 pinned: true,
-                backgroundColor: Theme.of(context).colorScheme.surface
-                    .withValues(alpha: 0.85),
+                backgroundColor: Theme.of(context).scaffoldBackgroundColor
+                    .withValues(alpha: 0.94),
                 surfaceTintColor: Colors.transparent,
                 elevation: 0,
                 scrolledUnderElevation: 1,

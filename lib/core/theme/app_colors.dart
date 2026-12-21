@@ -3,11 +3,11 @@ import 'package:flutter/material.dart';
 class AppColors {
   const AppColors._();
 
-  // Soft sage and stone surfaces for light and dark modes.
-  static const Color backgroundLight = Color(0xFFF5F7F4);
+  // Soft stone canvas, white cards, and mint wallet accents.
+  static const Color backgroundLight = Color(0xFFE8E8E8);
   static const Color surfaceLight = Color(0xFFFFFFFF);
-  static const Color surfaceVariantLight = Color(0xFFEDF1EC);
-  static const Color borderLight = Color(0xFFDCE3DC);
+  static const Color surfaceVariantLight = Color(0xFFF3F4F3);
+  static const Color borderLight = Color(0xFFDEE2DF);
   static const Color textPrimaryLight = Color(0xFF202923);
   static const Color textSecondaryLight = Color(0xFF536057);
   static const Color textTertiaryLight = Color(0xFF748078);
@@ -20,20 +20,20 @@ class AppColors {
   static const Color textSecondaryDark = Color(0xFFADB8AF);
   static const Color textTertiaryDark = Color(0xFF87938A);
 
-  // Muted sage actions and finance colors.
-  static const Color primary = Color(0xFF587362);
-  static const Color brandPrimary = Color(0xFF587362);
-  static const Color brandPrimaryDark = Color(0xFF465B4D);
+  // Charcoal controls, sage surfaces, and soft mint accents.
+  static const Color primary = Color(0xFF191C1A);
+  static const Color brandPrimary = Color(0xFF191C1A);
+  static const Color brandPrimaryDark = Color(0xFF111412);
   static const Color budgetNearLimit = Color(0xFF9A7847);
   static const Color onPrimary = Color(0xFFFFFFFF);
-  static const Color fab = Color(0xFF587362);
+  static const Color fab = Color(0xFF191C1A);
   static const Color primaryBright = Color(0xFFAFC3B3);
-  static const Color primaryContainerLight = Color(0xFFE1EAE2);
+  static const Color primaryContainerLight = Color(0xFFD5EFE9);
   static const Color primaryContainerDark = Color(0xFF304238);
-  static const Color onPrimaryContainerLight = Color(0xFF334A3B);
+  static const Color onPrimaryContainerLight = Color(0xFF205247);
   static const Color onPrimaryContainerDark = Color(0xFFD0DED2);
-  static const Color balanceCardLight = Color(0xFF5C7162);
-  static const Color balanceCardDark = Color(0xFF394A3F);
+  static const Color balanceCardLight = Color(0xFF111412);
+  static const Color balanceCardDark = Color(0xFF1D241F);
   static const List<int> calmPalette = [
     0xFF73977D,
     0xFF637F91,

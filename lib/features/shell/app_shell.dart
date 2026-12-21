@@ -34,8 +34,9 @@ class _AppShellState extends State<AppShell> {
         width: 56,
         height: 56,
         child: FloatingActionButton(
-          elevation: 8,
-          backgroundColor: AppColors.primaryContainerLight,
+          elevation: 6,
+          backgroundColor: Colors.white,
+          tooltip: 'Tambah transaksi',
           shape: const CircleBorder(),
           onPressed: () {
             Navigator.push(
@@ -43,7 +44,7 @@ class _AppShellState extends State<AppShell> {
               MaterialPageRoute(builder: (_) => const AddTransactionScreen()),
             );
           },
-          child: const Icon(Icons.add, size: 28, color: Colors.white),
+          child: const Icon(Icons.add, size: 28, color: AppColors.primary),
         ),
       ),
       floatingActionButtonLocation: FloatingActionButtonLocation.centerDocked,
@@ -57,9 +58,9 @@ class _AppShellState extends State<AppShell> {
           ),
         ),
         child: BottomAppBar(
-          color: Theme.of(context).colorScheme.surfaceContainerLowest,
+          color: AppColors.primary,
           elevation: 0,
-          height: 64,
+          height: 68,
           notchMargin: 6,
           shape: const CircularNotchedRectangle(),
           child: Row(
@@ -113,9 +114,7 @@ class _NavItem extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final color = active
-        ? Theme.of(context).colorScheme.primary
-        : Theme.of(context).colorScheme.onSurfaceVariant;
+    final color = active ? Colors.white : Colors.white.withValues(alpha: 0.62);
     final fontWeight = active ? FontWeight.w600 : FontWeight.w400;
 
     return Expanded(
